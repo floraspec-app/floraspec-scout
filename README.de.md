@@ -3,7 +3,7 @@
 **Der Pin-Scanner für ESP32-Boards.** Scout prüft dein Board und sagt dir, was du wo anschließen kannst –
 damit du es mit Sensoren bestücken und in [FloraSpec](https://github.com/artetremo-cell/floraspec) einbinden kannst.
 
-<p align="center"><a href="README.md">🇬🇧 English</a> · <a href="https://github.com/artetremo-cell/floraspec-scout/releases">⬇ Download</a> · <a href="https://github.com/artetremo-cell/floraspec-scout/issues">🐞 Problem melden</a> · <a href="https://discord.gg/wp8vjTJ9bn">💬 Discord</a></p>
+<p align="center"><a href="README.md">🇬🇧 English</a> · <a href="https://github.com/floraspec-app/floraspec-scout/releases">⬇ Download</a> · <a href="https://github.com/floraspec-app/floraspec-scout/issues">🐞 Problem melden</a> · <a href="https://discord.gg/wp8vjTJ9bn">💬 Discord</a></p>
 
 ## Was Scout macht
 
@@ -43,7 +43,7 @@ ESP32-CAM (AI-Thinker), Cheap Yellow Display (ESP32-2432S028), ESP32-S3 DevKitC-
 
 ## Herunterladen und starten
 
-Unter [Releases](https://github.com/artetremo-cell/floraspec-scout/releases) liegen fertige Pakete:
+Unter [Releases](https://github.com/floraspec-app/floraspec-scout/releases) liegen fertige Pakete:
 
 - **Windows:** `FloraSpec-Scout-…-windows-….zip` entpacken, `FloraSpec-Scout.exe` starten.
   Boards mit CH340-Chip brauchen evtl. den Treiber *CH341SER* vom Hersteller WCH.
@@ -84,7 +84,7 @@ Nicht weitergeben.
 - Programm: `app/scout` (Python, Qt/PySide6, esptool)
 - Technische Details und Protokoll: [docs/TECHNIK.md](docs/TECHNIK.md)
 
-Fragen, Boards ergänzen, Fehler melden: gern über die [Issues](https://github.com/artetremo-cell/floraspec-scout/issues) oder auf unserem **[Discord-Server](https://discord.gg/wp8vjTJ9bn)** (Deutsch und Englisch).
+Fragen, Boards ergänzen, Fehler melden: gern über die [Issues](https://github.com/floraspec-app/floraspec-scout/issues) oder auf unserem **[Discord-Server](https://discord.gg/wp8vjTJ9bn)** (Deutsch und Englisch).
 
 ## Lizenz
 

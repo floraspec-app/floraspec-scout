@@ -74,4 +74,4 @@ The **licensor** is the individual or entity offering these terms, and the **sof
 
 ---
 
-Required Notice: Copyright (c) 2026 yingasamo (https://github.com/artetremo-cell/floraspec-scout)
+Required Notice: Copyright (c) 2026 yingasamo (https://github.com/floraspec-app/floraspec-scout)

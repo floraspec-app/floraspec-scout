@@ -24,7 +24,7 @@ from .i2c_geraete import ART_TEXT, deuten
 GRUEN_DUNKEL = "#173f26"
 GRUEN = "#2f9e4a"
 GRUEN_HELL = "#8ee06a"
-REPO = "https://github.com/artetremo-cell/floraspec-scout"
+REPO = "https://github.com/floraspec-app/floraspec-scout"
 
 KLASSEN_FARBE = {
     "tabu": ("#d9d9d9", "#666666"), "belegt": ("#cfe3ff", "#173f6f"), "bus": ("#e2d6fb", "#3d2a75"),

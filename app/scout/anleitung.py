@@ -167,7 +167,7 @@ und FloraSpec findet ihn – keine Einstellungen nötig.</p>
 <p>Wenn du dir unsicher bist: Belegung in Scout speichern und als Text exportieren. Damit kannst du jederzeit
 nachsehen, was wo hängt – oder jemanden um Hilfe bitten.</p>
 <p class="box">Selbst etwas bauen, Fragen stellen, Boards ergänzen: Das FloraSpec-Scout-Projekt liegt auf
-GitHub unter <b>artetremo-cell/floraspec-scout</b>.</p>
+GitHub unter <b>floraspec-app/floraspec-scout</b>.</p>
 """),
 ]
 

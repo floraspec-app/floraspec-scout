@@ -3,7 +3,7 @@
 **The pin scanner for ESP32 boards.** Scout checks your board and tells you what you can connect where –
 so you can fit it with sensors and use it with [FloraSpec](https://github.com/artetremo-cell/floraspec).
 
-<p align="center"><a href="README.de.md">🇩🇪 Deutsch</a> · <a href="https://github.com/artetremo-cell/floraspec-scout/releases">⬇ Download</a> · <a href="https://github.com/artetremo-cell/floraspec-scout/issues">🐞 Report a problem</a> · <a href="https://discord.gg/wp8vjTJ9bn">💬 Discord</a></p>
+<p align="center"><a href="README.de.md">🇩🇪 Deutsch</a> · <a href="https://github.com/floraspec-app/floraspec-scout/releases">⬇ Download</a> · <a href="https://github.com/floraspec-app/floraspec-scout/issues">🐞 Report a problem</a> · <a href="https://discord.gg/wp8vjTJ9bn">💬 Discord</a></p>
 
 The app itself is currently in German.
 
@@ -37,7 +37,7 @@ ESP32 · ESP32-S2 · ESP32-S3 · ESP32-C3 · ESP32-C6
 
 ## Download
 
-See [Releases](https://github.com/artetremo-cell/floraspec-scout/releases):
+See [Releases](https://github.com/floraspec-app/floraspec-scout/releases):
 
 - **Windows:** unzip `FloraSpec-Scout-…-windows-….zip`, run `FloraSpec-Scout.exe`. CH340 boards may need the *CH341SER* driver from WCH.
 - **Linux:** unpack `FloraSpec-Scout-…-linux-….tar.gz`, run `./FloraSpec-Scout`; `./einrichten-linux.sh` adds a menu entry. For USB access: `sudo usermod -aG dialout $USER`, then log in again.
@@ -57,7 +57,7 @@ Firmware backups contain the full flash including stored Wi-Fi passwords – don
 
 ## Community
 
-Questions, ideas, new boards: [issues](https://github.com/artetremo-cell/floraspec-scout/issues) or our **[Discord server](https://discord.gg/wp8vjTJ9bn)** (English and German).
+Questions, ideas, new boards: [issues](https://github.com/floraspec-app/floraspec-scout/issues) or our **[Discord server](https://discord.gg/wp8vjTJ9bn)** (English and German).
 
 ## License
 
